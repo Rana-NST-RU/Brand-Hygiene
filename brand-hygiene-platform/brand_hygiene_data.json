@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Zepto",
+    "logo": null,
+    "icon": null,
+    "avatar": null,
+    "typography": null,
+    "about_brand": "NovaTech is a modern AI-powered productivity platform designed for startups and remote teams.\nWe focus on simplifying workflows and improving collaboration.",
+    "created_at": "2026-03-31T18:33:07.000Z",
+    "updated_at": "2026-03-31T18:33:07.000Z"
+  },
+  {
+    "id": 2,
+    "name": "NovaTech",
+    "logo": null,
+    "icon": null,
+    "avatar": null,
+    "typography": null,
+    "about_brand": "Brand Colors\nPrimary: #4F46E5 (Indigo)\nSecondary: #22C55E (Green)\nAccent: #F59E0B (Amber)\n\nTypography\nPrimary Font: Inter\nSecondary Font: Poppins\n\nNovaTech is a modern AI-powered productivity platform designed for startups and remote teams.\nWe focus on simplifying workflows and improving collaboration.",
+    "created_at": "2026-03-31T18:34:15.000Z",
+    "updated_at": "2026-03-31T18:34:15.000Z"
+  },
+  {
+    "id": 3,
+    "name": "NovaTech",
+    "logo": null,
+    "icon": null,
+    "avatar": null,
+    "typography": null,
+    "about_brand": "NovaTech is a modern AI-powered productivity platform designed for startups and remote teams.\nWe focus on simplifying workflows and improving collaboration.\n\nBrand Colors\nPrimary: #4F46E5 (Indigo)\nSecondary: #22C55E (Green)\nAccent: #F59E0B (Amber)\n\nTypography\nPrimary Font: Inter\nSecondary Font: Poppins",
+    "created_at": "2026-03-31T18:40:52.000Z",
+    "updated_at": "2026-03-31T18:40:52.000Z"
+  }
+]
